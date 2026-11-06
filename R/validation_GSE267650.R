@@ -1,8 +1,8 @@
 # validation_GSE267650.R -- external validation of the signature (Section 4.6, notebook 3).
 #
-# GSE267650 (mouse, 20 min bilateral renal pedicle clamping): non-operated controls,
+# GSE267650 (mouse, 20 min bilateral renal pedicle clamping): controls without IRI,
 # ischemia-only animals and animals reperfused for 4-72 h; genetically modified animals
-# (Azin1) are excluded. Two comparisons: reperfused vs non-operated controls, and
+# (Azin1) are excluded. Two comparisons: reperfused vs controls without IRI, and
 # reperfused vs ischemia-only.
 #
 # For each comparison, genes with at least 10 counts in at least 20% of the samples

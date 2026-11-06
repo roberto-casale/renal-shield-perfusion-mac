@@ -43,6 +43,7 @@ fig_dataset_prisma <- function(n_identified, n_included, file, organisms = NULL,
       list(ln(sprintf("%s series", format(n_identified, big.mark = ",")), LEAD, "bold", INK),
            ln("returned by the declared Entrez query over GEO")),
       lapply(query_lines, ln),
+      list(ln("* matches any word ending: ischemia, ischemic")),
       if (!is.null(searched_on)) list(ln(sprintf("queried %s", searched_on))) else list())),
     criteria = list(head = "INCLUSION CRITERIA", col = MUTE, fill = FILL, edge = RULE, lines = list(
       ln("renal ischemia-reperfusion injury"),

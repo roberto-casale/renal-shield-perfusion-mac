@@ -6,7 +6,8 @@
 #   ./run_all_macos.sh datasets     notebook 1: GEO series -> per-dataset tables, Table 1
 #   ./run_all_macos.sh analysis     notebook 2: signature, enrichment, figures, Table S4
 #   ./run_all_macos.sh validation   notebook 3: external validation on GSE267650
-#   ./run_all_macos.sh all          notebooks 1, 2 and 3, in this order
+#   ./run_all_macos.sh additional   notebook 4: additional analyses (Tables S4, S9 and S11)
+#   ./run_all_macos.sh all          notebooks 1, 2, 3 and 4, in this order
 #
 # Jupyter is taken from $JUPYTER if set, otherwise from the PATH. The locale is fixed to
 # en_US.UTF-8 because the sort order of gene symbols depends on it.
@@ -41,6 +42,8 @@ case "${1:-}" in
   datasets)   run_nb 01_datasets.ipynb ;;
   analysis)   run_nb 02_analysis.ipynb ;;
   validation) run_nb 03_validation.ipynb ;;
-  all)        run_nb 01_datasets.ipynb; run_nb 02_analysis.ipynb; run_nb 03_validation.ipynb ;;
-  *)          echo "usage: $0 {setup|datasets|analysis|validation|all}" >&2; exit 2 ;;
+  additional) run_nb 04_additional_analyses.ipynb ;;
+  all)        run_nb 01_datasets.ipynb; run_nb 02_analysis.ipynb; run_nb 03_validation.ipynb
+              run_nb 04_additional_analyses.ipynb ;;
+  *)          echo "usage: $0 {setup|datasets|analysis|validation|additional|all}" >&2; exit 2 ;;
 esac

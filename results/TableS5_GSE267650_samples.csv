@@ -1,9 +1,9 @@
 "gsm","geo_title","counts_column","genotype","treatment","time","group","hours_after_reperfusion"
-"GSM8271629","WT_Ctl-No-IRI_1","WT_Ctl-No-IR_1","WT","none","none","non-operated control",NA
-"GSM8271630","WT_Ctl-No-IRI_2","WT_Ctl-No-IR_2","WT","none","none","non-operated control",NA
-"GSM8271631","WT_Ctl-No-IRI_3","WT_Ctl-No-IR_3","WT","none","none","non-operated control",NA
-"GSM8271632","WT_Ctl-No-IRI_4","WT_Ctl-No-IR_4","WT","none","none","non-operated control",NA
-"GSM8271633","WT_Ctl-No-IRI_5","WT_Ctl-No-IR_5","WT","none","none","non-operated control",NA
+"GSM8271629","WT_Ctl-No-IRI_1","WT_Ctl-No-IR_1","WT","none","none","control without IRI",NA
+"GSM8271630","WT_Ctl-No-IRI_2","WT_Ctl-No-IR_2","WT","none","none","control without IRI",NA
+"GSM8271631","WT_Ctl-No-IRI_3","WT_Ctl-No-IR_3","WT","none","none","control without IRI",NA
+"GSM8271632","WT_Ctl-No-IRI_4","WT_Ctl-No-IR_4","WT","none","none","control without IRI",NA
+"GSM8271633","WT_Ctl-No-IRI_5","WT_Ctl-No-IR_5","WT","none","none","control without IRI",NA
 "GSM8271634","WT_Ischemia_20min_without_reperfusion_1","WT_Ischemia_20min_without_reperfusion_1","WT","IRI","20min","ischemia only",NA
 "GSM8271635","WT_Ischemia_20min_without_reperfusion_2","WT_Ischemia_20min_without_reperfusion_2","WT","IRI","20min","ischemia only",NA
 "GSM8271636","WT_Ischemia_20min_without_reperfusion_3","WT_Ischemia_20min_without_reperfusion_3","WT","IRI","20min","ischemia only",NA

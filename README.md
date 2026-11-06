@@ -20,11 +20,13 @@ GSE267650, that took no part in its construction.
 | Table S1 | `results/TableS1_enrichment.csv` (gene counts of each database: `results/TableS1_database_counts.csv`) | 2 |
 | Table S2 | `results/TableS2_screening.csv` (decisions in `data/screening_decisions.csv`) | 1 |
 | Table S3 | `results/TableS3_series.csv` (input files, processing and model of each series) | 1 |
-| Table S4 | `results/TableS4_sensitivity.csv` (gene by gene: `results/TableS4_sensitivity_genes.csv`) | 2 |
+| Table S4 | `results/TableS4_sensitivity.csv` (gene by gene: `results/TableS4_sensitivity_genes.csv`); without GSE30718: `results/TableS4_without_GSE30718.csv` (gene by gene: `results/TableS4_without_GSE30718_genes.csv`); without each series in turn: `results/TableS4_leave_one_out.csv` (gene by gene: `results/TableS4_leave_one_out_genes.csv`) | 2 and 4 |
 | Table S5 | `results/TableS5_GSE267650_samples.csv` (animals per group and time point: `results/TableS5_GSE267650_groups.csv`) | 3 |
 | Table S6 | `results/TableS6_concordance_by_direction.csv` | 3 |
 | Table S7 | `results/TableS7_signature_all_genes.csv` (every tested gene) | 2 |
 | Table S8 | `results/TableS8_samples.csv` (every analysed sample of the nine series) | 1 |
+| Table S9 | `results/TableS9_time_course.csv` (GSE267650: each reperfusion time against ischemia-only; gene by gene: `results/TableS9_time_course_genes.csv`) | 4 |
+| Table S11 | `results/TableS11_cell_type_origin.csv` (GSE139107, single-nucleus atlas of the mouse kidney: positive nuclei of five signature genes and two control genes in five groups of cells; each mouse: `results/TableS11_cell_type_origin_by_mouse.csv`) | 4 |
 | Figure 2 | `figures/Figure2_interventions.png` | 2 |
 | Figure 3 | `figures/Figure3_workflow.png` | 2 |
 | Section 2.4: concordance, median oriented log2 fold change, permutation p-value | `results/validation_summary.csv` (gene by gene: `results/validation_genes_vs_controls.csv`, `results/validation_genes_vs_ischemia.csv`) | 3 |
@@ -44,6 +46,7 @@ and `results/signature_one_to_one_sensitivity.csv` (notebook 2).
 notebook/    01_datasets.ipynb     GEO series -> per-dataset differential expression
              02_analysis.ipynb     signature, enrichment, figures, sensitivity analyses
              03_validation.ipynb   external validation on GSE267650
+             04_additional_analyses.ipynb   analyses added in the revision (Tables S4, S9 and S11)
 R/           the code the notebooks run, one module per step
 results/     tables (CSV)
 figures/     figures (PNG)
@@ -60,12 +63,13 @@ Requirements: R 4.4.3 with Bioconductor 3.20, and Python 3 with Jupyter.
 ```
 Rscript R/00_install.R          # R packages into env/rlib (versions in renv.lock)
 ./run_all_macos.sh setup        # register the R kernel for Jupyter
-./run_all_macos.sh all          # notebooks 1, 2 and 3
+./run_all_macos.sh all          # notebooks 1, 2, 3 and 4
 ```
 
-On Windows: `.\run_all.ps1` (setup, then the three notebooks). Notebook 1 downloads the
-GEO series into `data/`; notebooks 2 and 3 can be run on their own once the files in
-`results/` exist.
+On Windows: `.\run_all.ps1` (setup, then the four notebooks). Notebook 1 downloads the
+GEO series into `data/`; notebooks 2, 3 and 4 can be run on their own once the files in
+`results/` exist (notebook 4 uses the outputs of notebook 3, and downloads the files of
+GSE139107, 87 MB, into `data/singlecell/`).
 
 ## Licence
 

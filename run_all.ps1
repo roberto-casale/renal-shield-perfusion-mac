@@ -3,15 +3,16 @@
 
       .\run_all.ps1 -Setup         install the R packages into env\rlib, create a Python
                                    environment with Jupyter, register the R kernel
-      .\run_all.ps1 -Execute       run notebooks 1, 2 and 3, in this order
+      .\run_all.ps1 -Execute       run notebooks 1, 2, 3 and 4, in this order
       .\run_all.ps1 -Analysis      run notebook 2 only
       .\run_all.ps1 -Validation    run notebook 3 only
-      .\run_all.ps1                setup, then notebooks 1, 2 and 3
+      .\run_all.ps1 -Additional    run notebook 4 only
+      .\run_all.ps1                setup, then notebooks 1, 2, 3 and 4
 
   Requires R 4.4.3 (with Rtools44) and Python 3. The R code uses this file to find the
   project root, so it must stay in the root folder.
 #>
-param([switch]$Setup, [switch]$Execute, [switch]$Analysis, [switch]$Validation)
+param([switch]$Setup, [switch]$Execute, [switch]$Analysis, [switch]$Validation, [switch]$Additional)
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
 $env:RENAL_IRI_ROOT = $root
@@ -25,7 +26,7 @@ if (-not $Rscript) {
   if (-not $Rscript) { throw "Rscript.exe not found. Install R 4.4.3 (+ Rtools44) or add it to PATH." }
 }
 $venv = "$root\env\py"
-if ($Analysis -or $Validation) { $Execute = $true }
+if ($Analysis -or $Validation -or $Additional) { $Execute = $true }
 if (-not $Setup -and -not $Execute) { $Setup = $true; $Execute = $true }
 
 if ($Setup) {
@@ -49,7 +50,8 @@ if ($Execute) {
   Set-Location $root
   $books = if ($Validation) { @("03_validation.ipynb") }
            elseif ($Analysis) { @("02_analysis.ipynb") }
-           else { @("01_datasets.ipynb", "02_analysis.ipynb", "03_validation.ipynb") }
+           elseif ($Additional) { @("04_additional_analyses.ipynb") }
+           else { @("01_datasets.ipynb", "02_analysis.ipynb", "03_validation.ipynb", "04_additional_analyses.ipynb") }
   foreach ($nb in $books) {
     Write-Host "== Executing notebook\$nb ==" -ForegroundColor Cyan
     & "$venv\Scripts\jupyter.exe" nbconvert --to notebook --execute --inplace `

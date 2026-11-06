@@ -1,0 +1,421 @@
+"gene","time","mouse","cell_group","positive_nuclei","nuclei","percent_positive"
+"SERPINE1","sham","1","Injured proximal tubule",1,102,0.980392156862745
+"SERPINE1","sham","1","Other epithelial cells",32,12722,0.251532777865116
+"SERPINE1","sham","1","Endothelial cells",11,1660,0.662650602409639
+"SERPINE1","sham","1","Fibroblasts and pericytes",15,594,2.52525252525253
+"SERPINE1","sham","1","White blood cells",0,366,0
+"SERPINE1","sham","2","Injured proximal tubule",0,57,0
+"SERPINE1","sham","2","Other epithelial cells",5,4849,0.103114044132811
+"SERPINE1","sham","2","Endothelial cells",5,584,0.856164383561644
+"SERPINE1","sham","2","Fibroblasts and pericytes",2,162,1.23456790123457
+"SERPINE1","sham","2","White blood cells",0,93,0
+"SERPINE1","sham","3","Injured proximal tubule",0,48,0
+"SERPINE1","sham","3","Other epithelial cells",3,4527,0.0662690523525514
+"SERPINE1","sham","3","Endothelial cells",2,626,0.319488817891374
+"SERPINE1","sham","3","Fibroblasts and pericytes",2,162,1.23456790123457
+"SERPINE1","sham","3","White blood cells",0,102,0
+"ICAM1","sham","1","Injured proximal tubule",5,102,4.90196078431373
+"ICAM1","sham","1","Other epithelial cells",150,12722,1.17905989624273
+"ICAM1","sham","1","Endothelial cells",75,1660,4.51807228915663
+"ICAM1","sham","1","Fibroblasts and pericytes",16,594,2.69360269360269
+"ICAM1","sham","1","White blood cells",9,366,2.45901639344262
+"ICAM1","sham","2","Injured proximal tubule",0,57,0
+"ICAM1","sham","2","Other epithelial cells",49,4849,1.01051763250155
+"ICAM1","sham","2","Endothelial cells",20,584,3.42465753424658
+"ICAM1","sham","2","Fibroblasts and pericytes",2,162,1.23456790123457
+"ICAM1","sham","2","White blood cells",0,93,0
+"ICAM1","sham","3","Injured proximal tubule",3,48,6.25
+"ICAM1","sham","3","Other epithelial cells",37,4527,0.817318312348133
+"ICAM1","sham","3","Endothelial cells",19,626,3.03514376996805
+"ICAM1","sham","3","Fibroblasts and pericytes",2,162,1.23456790123457
+"ICAM1","sham","3","White blood cells",1,102,0.980392156862745
+"EDN1","sham","1","Injured proximal tubule",2,102,1.96078431372549
+"EDN1","sham","1","Other epithelial cells",29,12722,0.227951579940261
+"EDN1","sham","1","Endothelial cells",6,1660,0.36144578313253
+"EDN1","sham","1","Fibroblasts and pericytes",0,594,0
+"EDN1","sham","1","White blood cells",0,366,0
+"EDN1","sham","2","Injured proximal tubule",1,57,1.75438596491228
+"EDN1","sham","2","Other epithelial cells",13,4849,0.268096514745308
+"EDN1","sham","2","Endothelial cells",0,584,0
+"EDN1","sham","2","Fibroblasts and pericytes",1,162,0.617283950617284
+"EDN1","sham","2","White blood cells",0,93,0
+"EDN1","sham","3","Injured proximal tubule",1,48,2.08333333333333
+"EDN1","sham","3","Other epithelial cells",16,4527,0.353434945880274
+"EDN1","sham","3","Endothelial cells",0,626,0
+"EDN1","sham","3","Fibroblasts and pericytes",1,162,0.617283950617284
+"EDN1","sham","3","White blood cells",1,102,0.980392156862745
+"LCN2","sham","1","Injured proximal tubule",0,102,0
+"LCN2","sham","1","Other epithelial cells",1,12722,0.00786039930828486
+"LCN2","sham","1","Endothelial cells",2,1660,0.120481927710843
+"LCN2","sham","1","Fibroblasts and pericytes",0,594,0
+"LCN2","sham","1","White blood cells",0,366,0
+"LCN2","sham","2","Injured proximal tubule",0,57,0
+"LCN2","sham","2","Other epithelial cells",0,4849,0
+"LCN2","sham","2","Endothelial cells",0,584,0
+"LCN2","sham","2","Fibroblasts and pericytes",0,162,0
+"LCN2","sham","2","White blood cells",0,93,0
+"LCN2","sham","3","Injured proximal tubule",0,48,0
+"LCN2","sham","3","Other epithelial cells",0,4527,0
+"LCN2","sham","3","Endothelial cells",1,626,0.159744408945687
+"LCN2","sham","3","Fibroblasts and pericytes",0,162,0
+"LCN2","sham","3","White blood cells",0,102,0
+"S100A9","sham","1","Injured proximal tubule",0,102,0
+"S100A9","sham","1","Other epithelial cells",2,12722,0.0157207986165697
+"S100A9","sham","1","Endothelial cells",0,1660,0
+"S100A9","sham","1","Fibroblasts and pericytes",0,594,0
+"S100A9","sham","1","White blood cells",0,366,0
+"S100A9","sham","2","Injured proximal tubule",0,57,0
+"S100A9","sham","2","Other epithelial cells",2,4849,0.0412456176531244
+"S100A9","sham","2","Endothelial cells",0,584,0
+"S100A9","sham","2","Fibroblasts and pericytes",0,162,0
+"S100A9","sham","2","White blood cells",0,93,0
+"S100A9","sham","3","Injured proximal tubule",0,48,0
+"S100A9","sham","3","Other epithelial cells",2,4527,0.0441793682350342
+"S100A9","sham","3","Endothelial cells",0,626,0
+"S100A9","sham","3","Fibroblasts and pericytes",0,162,0
+"S100A9","sham","3","White blood cells",0,102,0
+"HAVCR1","sham","1","Injured proximal tubule",0,102,0
+"HAVCR1","sham","1","Other epithelial cells",31,12722,0.243672378556831
+"HAVCR1","sham","1","Endothelial cells",2,1660,0.120481927710843
+"HAVCR1","sham","1","Fibroblasts and pericytes",0,594,0
+"HAVCR1","sham","1","White blood cells",0,366,0
+"HAVCR1","sham","2","Injured proximal tubule",0,57,0
+"HAVCR1","sham","2","Other epithelial cells",1,4849,0.0206228088265622
+"HAVCR1","sham","2","Endothelial cells",0,584,0
+"HAVCR1","sham","2","Fibroblasts and pericytes",0,162,0
+"HAVCR1","sham","2","White blood cells",0,93,0
+"HAVCR1","sham","3","Injured proximal tubule",1,48,2.08333333333333
+"HAVCR1","sham","3","Other epithelial cells",0,4527,0
+"HAVCR1","sham","3","Endothelial cells",0,626,0
+"HAVCR1","sham","3","Fibroblasts and pericytes",0,162,0
+"HAVCR1","sham","3","White blood cells",0,102,0
+"PTPRC","sham","1","Injured proximal tubule",1,102,0.980392156862745
+"PTPRC","sham","1","Other epithelial cells",69,12722,0.542367552271655
+"PTPRC","sham","1","Endothelial cells",5,1660,0.301204819277108
+"PTPRC","sham","1","Fibroblasts and pericytes",2,594,0.336700336700337
+"PTPRC","sham","1","White blood cells",66,366,18.0327868852459
+"PTPRC","sham","2","Injured proximal tubule",1,57,1.75438596491228
+"PTPRC","sham","2","Other epithelial cells",22,4849,0.453701794184368
+"PTPRC","sham","2","Endothelial cells",1,584,0.171232876712329
+"PTPRC","sham","2","Fibroblasts and pericytes",1,162,0.617283950617284
+"PTPRC","sham","2","White blood cells",10,93,10.752688172043
+"PTPRC","sham","3","Injured proximal tubule",0,48,0
+"PTPRC","sham","3","Other epithelial cells",35,4527,0.773138944113099
+"PTPRC","sham","3","Endothelial cells",0,626,0
+"PTPRC","sham","3","Fibroblasts and pericytes",1,162,0.617283950617284
+"PTPRC","sham","3","White blood cells",15,102,14.7058823529412
+"SERPINE1","4 h","1","Injured proximal tubule",101,1339,7.54294249439881
+"SERPINE1","4 h","1","Other epithelial cells",127,4983,2.54866546257275
+"SERPINE1","4 h","1","Endothelial cells",53,446,11.8834080717489
+"SERPINE1","4 h","1","Fibroblasts and pericytes",60,178,33.7078651685393
+"SERPINE1","4 h","1","White blood cells",5,107,4.67289719626168
+"SERPINE1","4 h","2","Injured proximal tubule",47,655,7.17557251908397
+"SERPINE1","4 h","2","Other epithelial cells",25,975,2.56410256410256
+"SERPINE1","4 h","2","Endothelial cells",16,217,7.37327188940092
+"SERPINE1","4 h","2","Fibroblasts and pericytes",14,79,17.7215189873418
+"SERPINE1","4 h","2","White blood cells",1,44,2.27272727272727
+"SERPINE1","4 h","3","Injured proximal tubule",26,792,3.28282828282828
+"SERPINE1","4 h","3","Other epithelial cells",119,4284,2.77777777777778
+"SERPINE1","4 h","3","Endothelial cells",34,244,13.9344262295082
+"SERPINE1","4 h","3","Fibroblasts and pericytes",17,114,14.9122807017544
+"SERPINE1","4 h","3","White blood cells",2,29,6.89655172413793
+"ICAM1","4 h","1","Injured proximal tubule",30,1339,2.24047796863331
+"ICAM1","4 h","1","Other epithelial cells",137,4983,2.74934778246037
+"ICAM1","4 h","1","Endothelial cells",20,446,4.48430493273543
+"ICAM1","4 h","1","Fibroblasts and pericytes",5,178,2.80898876404494
+"ICAM1","4 h","1","White blood cells",1,107,0.934579439252336
+"ICAM1","4 h","2","Injured proximal tubule",26,655,3.96946564885496
+"ICAM1","4 h","2","Other epithelial cells",37,975,3.79487179487179
+"ICAM1","4 h","2","Endothelial cells",7,217,3.2258064516129
+"ICAM1","4 h","2","Fibroblasts and pericytes",1,79,1.26582278481013
+"ICAM1","4 h","2","White blood cells",2,44,4.54545454545455
+"ICAM1","4 h","3","Injured proximal tubule",30,792,3.78787878787879
+"ICAM1","4 h","3","Other epithelial cells",149,4284,3.4780578898226
+"ICAM1","4 h","3","Endothelial cells",18,244,7.37704918032787
+"ICAM1","4 h","3","Fibroblasts and pericytes",7,114,6.14035087719298
+"ICAM1","4 h","3","White blood cells",1,29,3.44827586206897
+"EDN1","4 h","1","Injured proximal tubule",2,1339,0.149365197908887
+"EDN1","4 h","1","Other epithelial cells",63,4983,1.26429861529199
+"EDN1","4 h","1","Endothelial cells",5,446,1.12107623318386
+"EDN1","4 h","1","Fibroblasts and pericytes",0,178,0
+"EDN1","4 h","1","White blood cells",0,107,0
+"EDN1","4 h","2","Injured proximal tubule",1,655,0.152671755725191
+"EDN1","4 h","2","Other epithelial cells",8,975,0.82051282051282
+"EDN1","4 h","2","Endothelial cells",5,217,2.30414746543779
+"EDN1","4 h","2","Fibroblasts and pericytes",2,79,2.53164556962025
+"EDN1","4 h","2","White blood cells",0,44,0
+"EDN1","4 h","3","Injured proximal tubule",11,792,1.38888888888889
+"EDN1","4 h","3","Other epithelial cells",71,4284,1.65732959850607
+"EDN1","4 h","3","Endothelial cells",2,244,0.819672131147541
+"EDN1","4 h","3","Fibroblasts and pericytes",2,114,1.75438596491228
+"EDN1","4 h","3","White blood cells",0,29,0
+"LCN2","4 h","1","Injured proximal tubule",6,1339,0.448095593726662
+"LCN2","4 h","1","Other epithelial cells",126,4983,2.52859723058399
+"LCN2","4 h","1","Endothelial cells",22,446,4.93273542600897
+"LCN2","4 h","1","Fibroblasts and pericytes",3,178,1.68539325842697
+"LCN2","4 h","1","White blood cells",4,107,3.73831775700935
+"LCN2","4 h","2","Injured proximal tubule",1,655,0.152671755725191
+"LCN2","4 h","2","Other epithelial cells",8,975,0.82051282051282
+"LCN2","4 h","2","Endothelial cells",3,217,1.38248847926267
+"LCN2","4 h","2","Fibroblasts and pericytes",0,79,0
+"LCN2","4 h","2","White blood cells",1,44,2.27272727272727
+"LCN2","4 h","3","Injured proximal tubule",2,792,0.252525252525253
+"LCN2","4 h","3","Other epithelial cells",20,4284,0.466853408029879
+"LCN2","4 h","3","Endothelial cells",4,244,1.63934426229508
+"LCN2","4 h","3","Fibroblasts and pericytes",0,114,0
+"LCN2","4 h","3","White blood cells",0,29,0
+"S100A9","4 h","1","Injured proximal tubule",3,1339,0.224047796863331
+"S100A9","4 h","1","Other epithelial cells",20,4983,0.401364639775236
+"S100A9","4 h","1","Endothelial cells",2,446,0.448430493273543
+"S100A9","4 h","1","Fibroblasts and pericytes",1,178,0.561797752808989
+"S100A9","4 h","1","White blood cells",0,107,0
+"S100A9","4 h","2","Injured proximal tubule",5,655,0.763358778625954
+"S100A9","4 h","2","Other epithelial cells",6,975,0.615384615384615
+"S100A9","4 h","2","Endothelial cells",2,217,0.921658986175115
+"S100A9","4 h","2","Fibroblasts and pericytes",0,79,0
+"S100A9","4 h","2","White blood cells",0,44,0
+"S100A9","4 h","3","Injured proximal tubule",14,792,1.76767676767677
+"S100A9","4 h","3","Other epithelial cells",44,4284,1.02707749766573
+"S100A9","4 h","3","Endothelial cells",3,244,1.22950819672131
+"S100A9","4 h","3","Fibroblasts and pericytes",4,114,3.50877192982456
+"S100A9","4 h","3","White blood cells",0,29,0
+"HAVCR1","4 h","1","Injured proximal tubule",227,1339,16.9529499626587
+"HAVCR1","4 h","1","Other epithelial cells",201,4983,4.03371462974112
+"HAVCR1","4 h","1","Endothelial cells",9,446,2.01793721973094
+"HAVCR1","4 h","1","Fibroblasts and pericytes",3,178,1.68539325842697
+"HAVCR1","4 h","1","White blood cells",4,107,3.73831775700935
+"HAVCR1","4 h","2","Injured proximal tubule",99,655,15.1145038167939
+"HAVCR1","4 h","2","Other epithelial cells",32,975,3.28205128205128
+"HAVCR1","4 h","2","Endothelial cells",3,217,1.38248847926267
+"HAVCR1","4 h","2","Fibroblasts and pericytes",3,79,3.79746835443038
+"HAVCR1","4 h","2","White blood cells",0,44,0
+"HAVCR1","4 h","3","Injured proximal tubule",45,792,5.68181818181818
+"HAVCR1","4 h","3","Other epithelial cells",51,4284,1.19047619047619
+"HAVCR1","4 h","3","Endothelial cells",4,244,1.63934426229508
+"HAVCR1","4 h","3","Fibroblasts and pericytes",2,114,1.75438596491228
+"HAVCR1","4 h","3","White blood cells",1,29,3.44827586206897
+"PTPRC","4 h","1","Injured proximal tubule",1,1339,0.0746825989544436
+"PTPRC","4 h","1","Other epithelial cells",18,4983,0.361228175797712
+"PTPRC","4 h","1","Endothelial cells",1,446,0.224215246636771
+"PTPRC","4 h","1","Fibroblasts and pericytes",1,178,0.561797752808989
+"PTPRC","4 h","1","White blood cells",10,107,9.34579439252336
+"PTPRC","4 h","2","Injured proximal tubule",4,655,0.610687022900763
+"PTPRC","4 h","2","Other epithelial cells",7,975,0.717948717948718
+"PTPRC","4 h","2","Endothelial cells",0,217,0
+"PTPRC","4 h","2","Fibroblasts and pericytes",0,79,0
+"PTPRC","4 h","2","White blood cells",2,44,4.54545454545455
+"PTPRC","4 h","3","Injured proximal tubule",1,792,0.126262626262626
+"PTPRC","4 h","3","Other epithelial cells",22,4284,0.513538748832866
+"PTPRC","4 h","3","Endothelial cells",2,244,0.819672131147541
+"PTPRC","4 h","3","Fibroblasts and pericytes",0,114,0
+"PTPRC","4 h","3","White blood cells",2,29,6.89655172413793
+"SERPINE1","12 h","1","Injured proximal tubule",122,1879,6.49281532730176
+"SERPINE1","12 h","1","Other epithelial cells",202,7351,2.74792545231941
+"SERPINE1","12 h","1","Endothelial cells",59,1142,5.16637478108581
+"SERPINE1","12 h","1","Fibroblasts and pericytes",125,559,22.3613595706619
+"SERPINE1","12 h","1","White blood cells",16,301,5.3156146179402
+"SERPINE1","12 h","2","Injured proximal tubule",40,668,5.98802395209581
+"SERPINE1","12 h","2","Other epithelial cells",92,3139,2.9308697037273
+"SERPINE1","12 h","2","Endothelial cells",27,511,5.28375733855186
+"SERPINE1","12 h","2","Fibroblasts and pericytes",54,245,22.0408163265306
+"SERPINE1","12 h","2","White blood cells",10,136,7.35294117647059
+"SERPINE1","12 h","3","Injured proximal tubule",45,591,7.61421319796954
+"SERPINE1","12 h","3","Other epithelial cells",80,3164,2.52844500632111
+"SERPINE1","12 h","3","Endothelial cells",21,495,4.24242424242424
+"SERPINE1","12 h","3","Fibroblasts and pericytes",37,183,20.2185792349727
+"SERPINE1","12 h","3","White blood cells",7,96,7.29166666666667
+"ICAM1","12 h","1","Injured proximal tubule",44,1879,2.34167110164981
+"ICAM1","12 h","1","Other epithelial cells",149,7351,2.02693511086927
+"ICAM1","12 h","1","Endothelial cells",56,1142,4.90367775831874
+"ICAM1","12 h","1","Fibroblasts and pericytes",9,559,1.61001788908766
+"ICAM1","12 h","1","White blood cells",4,301,1.32890365448505
+"ICAM1","12 h","2","Injured proximal tubule",11,668,1.64670658682635
+"ICAM1","12 h","2","Other epithelial cells",66,3139,2.10258043963046
+"ICAM1","12 h","2","Endothelial cells",25,511,4.89236790606654
+"ICAM1","12 h","2","Fibroblasts and pericytes",11,245,4.48979591836735
+"ICAM1","12 h","2","White blood cells",3,136,2.20588235294118
+"ICAM1","12 h","3","Injured proximal tubule",18,591,3.04568527918782
+"ICAM1","12 h","3","Other epithelial cells",69,3164,2.18078381795196
+"ICAM1","12 h","3","Endothelial cells",17,495,3.43434343434343
+"ICAM1","12 h","3","Fibroblasts and pericytes",4,183,2.18579234972678
+"ICAM1","12 h","3","White blood cells",0,96,0
+"EDN1","12 h","1","Injured proximal tubule",31,1879,1.64981373070782
+"EDN1","12 h","1","Other epithelial cells",193,7351,2.62549313018637
+"EDN1","12 h","1","Endothelial cells",40,1142,3.50262697022767
+"EDN1","12 h","1","Fibroblasts and pericytes",6,559,1.07334525939177
+"EDN1","12 h","1","White blood cells",4,301,1.32890365448505
+"EDN1","12 h","2","Injured proximal tubule",6,668,0.898203592814371
+"EDN1","12 h","2","Other epithelial cells",85,3139,2.70786874800892
+"EDN1","12 h","2","Endothelial cells",18,511,3.52250489236791
+"EDN1","12 h","2","Fibroblasts and pericytes",2,245,0.816326530612245
+"EDN1","12 h","2","White blood cells",0,136,0
+"EDN1","12 h","3","Injured proximal tubule",12,591,2.03045685279188
+"EDN1","12 h","3","Other epithelial cells",66,3164,2.08596713021492
+"EDN1","12 h","3","Endothelial cells",13,495,2.62626262626263
+"EDN1","12 h","3","Fibroblasts and pericytes",0,183,0
+"EDN1","12 h","3","White blood cells",2,96,2.08333333333333
+"LCN2","12 h","1","Injured proximal tubule",55,1879,2.92708887706227
+"LCN2","12 h","1","Other epithelial cells",412,7351,5.60467963542375
+"LCN2","12 h","1","Endothelial cells",76,1142,6.65499124343257
+"LCN2","12 h","1","Fibroblasts and pericytes",40,559,7.15563506261181
+"LCN2","12 h","1","White blood cells",28,301,9.30232558139535
+"LCN2","12 h","2","Injured proximal tubule",15,668,2.24550898203593
+"LCN2","12 h","2","Other epithelial cells",150,3139,4.77859190825104
+"LCN2","12 h","2","Endothelial cells",40,511,7.82778864970646
+"LCN2","12 h","2","Fibroblasts and pericytes",16,245,6.53061224489796
+"LCN2","12 h","2","White blood cells",16,136,11.7647058823529
+"LCN2","12 h","3","Injured proximal tubule",15,591,2.53807106598985
+"LCN2","12 h","3","Other epithelial cells",181,3164,5.72060682680152
+"LCN2","12 h","3","Endothelial cells",25,495,5.05050505050505
+"LCN2","12 h","3","Fibroblasts and pericytes",11,183,6.01092896174863
+"LCN2","12 h","3","White blood cells",12,96,12.5
+"S100A9","12 h","1","Injured proximal tubule",34,1879,1.80947312400213
+"S100A9","12 h","1","Other epithelial cells",196,7351,2.66630390423072
+"S100A9","12 h","1","Endothelial cells",40,1142,3.50262697022767
+"S100A9","12 h","1","Fibroblasts and pericytes",20,559,3.5778175313059
+"S100A9","12 h","1","White blood cells",8,301,2.6578073089701
+"S100A9","12 h","2","Injured proximal tubule",12,668,1.79640718562874
+"S100A9","12 h","2","Other epithelial cells",73,3139,2.32558139534884
+"S100A9","12 h","2","Endothelial cells",19,511,3.71819960861057
+"S100A9","12 h","2","Fibroblasts and pericytes",5,245,2.04081632653061
+"S100A9","12 h","2","White blood cells",5,136,3.67647058823529
+"S100A9","12 h","3","Injured proximal tubule",11,591,1.86125211505922
+"S100A9","12 h","3","Other epithelial cells",74,3164,2.33881163084703
+"S100A9","12 h","3","Endothelial cells",9,495,1.81818181818182
+"S100A9","12 h","3","Fibroblasts and pericytes",3,183,1.63934426229508
+"S100A9","12 h","3","White blood cells",1,96,1.04166666666667
+"HAVCR1","12 h","1","Injured proximal tubule",539,1879,28.6854709952102
+"HAVCR1","12 h","1","Other epithelial cells",645,7351,8.77431641953476
+"HAVCR1","12 h","1","Endothelial cells",32,1142,2.80210157618214
+"HAVCR1","12 h","1","Fibroblasts and pericytes",24,559,4.29338103756708
+"HAVCR1","12 h","1","White blood cells",17,301,5.64784053156146
+"HAVCR1","12 h","2","Injured proximal tubule",259,668,38.7724550898204
+"HAVCR1","12 h","2","Other epithelial cells",402,3139,12.8066263141128
+"HAVCR1","12 h","2","Endothelial cells",18,511,3.52250489236791
+"HAVCR1","12 h","2","Fibroblasts and pericytes",12,245,4.89795918367347
+"HAVCR1","12 h","2","White blood cells",5,136,3.67647058823529
+"HAVCR1","12 h","3","Injured proximal tubule",180,591,30.4568527918782
+"HAVCR1","12 h","3","Other epithelial cells",389,3164,12.2945638432364
+"HAVCR1","12 h","3","Endothelial cells",11,495,2.22222222222222
+"HAVCR1","12 h","3","Fibroblasts and pericytes",6,183,3.27868852459016
+"HAVCR1","12 h","3","White blood cells",7,96,7.29166666666667
+"PTPRC","12 h","1","Injured proximal tubule",12,1879,0.638637573177222
+"PTPRC","12 h","1","Other epithelial cells",54,7351,0.734593932798259
+"PTPRC","12 h","1","Endothelial cells",4,1142,0.350262697022767
+"PTPRC","12 h","1","Fibroblasts and pericytes",3,559,0.536672629695885
+"PTPRC","12 h","1","White blood cells",39,301,12.9568106312292
+"PTPRC","12 h","2","Injured proximal tubule",8,668,1.19760479041916
+"PTPRC","12 h","2","Other epithelial cells",27,3139,0.860146543485186
+"PTPRC","12 h","2","Endothelial cells",5,511,0.978473581213307
+"PTPRC","12 h","2","Fibroblasts and pericytes",1,245,0.408163265306122
+"PTPRC","12 h","2","White blood cells",16,136,11.7647058823529
+"PTPRC","12 h","3","Injured proximal tubule",3,591,0.50761421319797
+"PTPRC","12 h","3","Other epithelial cells",28,3164,0.884955752212389
+"PTPRC","12 h","3","Endothelial cells",4,495,0.808080808080808
+"PTPRC","12 h","3","Fibroblasts and pericytes",2,183,1.09289617486339
+"PTPRC","12 h","3","White blood cells",12,96,12.5
+"SERPINE1","2 days","1","Injured proximal tubule",58,916,6.33187772925764
+"SERPINE1","2 days","1","Other epithelial cells",231,12308,1.87682807929802
+"SERPINE1","2 days","1","Endothelial cells",21,518,4.05405405405405
+"SERPINE1","2 days","1","Fibroblasts and pericytes",19,291,6.52920962199313
+"SERPINE1","2 days","1","White blood cells",3,306,0.980392156862745
+"SERPINE1","2 days","2","Injured proximal tubule",47,317,14.8264984227129
+"SERPINE1","2 days","2","Other epithelial cells",66,3243,2.03515263644773
+"SERPINE1","2 days","2","Endothelial cells",8,445,1.79775280898876
+"SERPINE1","2 days","2","Fibroblasts and pericytes",15,279,5.37634408602151
+"SERPINE1","2 days","2","White blood cells",3,236,1.27118644067797
+"SERPINE1","2 days","3","Injured proximal tubule",6,102,5.88235294117647
+"SERPINE1","2 days","3","Other epithelial cells",20,1442,1.3869625520111
+"SERPINE1","2 days","3","Endothelial cells",5,222,2.25225225225225
+"SERPINE1","2 days","3","Fibroblasts and pericytes",4,115,3.47826086956522
+"SERPINE1","2 days","3","White blood cells",0,63,0
+"ICAM1","2 days","1","Injured proximal tubule",122,916,13.3187772925764
+"ICAM1","2 days","1","Other epithelial cells",439,12308,3.56678583035424
+"ICAM1","2 days","1","Endothelial cells",28,518,5.40540540540541
+"ICAM1","2 days","1","Fibroblasts and pericytes",12,291,4.12371134020619
+"ICAM1","2 days","1","White blood cells",14,306,4.57516339869281
+"ICAM1","2 days","2","Injured proximal tubule",22,317,6.94006309148265
+"ICAM1","2 days","2","Other epithelial cells",91,3243,2.80604378661733
+"ICAM1","2 days","2","Endothelial cells",20,445,4.49438202247191
+"ICAM1","2 days","2","Fibroblasts and pericytes",16,279,5.73476702508961
+"ICAM1","2 days","2","White blood cells",12,236,5.08474576271186
+"ICAM1","2 days","3","Injured proximal tubule",4,102,3.92156862745098
+"ICAM1","2 days","3","Other epithelial cells",50,1442,3.46740638002774
+"ICAM1","2 days","3","Endothelial cells",13,222,5.85585585585586
+"ICAM1","2 days","3","Fibroblasts and pericytes",7,115,6.08695652173913
+"ICAM1","2 days","3","White blood cells",3,63,4.76190476190476
+"EDN1","2 days","1","Injured proximal tubule",48,916,5.24017467248908
+"EDN1","2 days","1","Other epithelial cells",355,12308,2.88430289242769
+"EDN1","2 days","1","Endothelial cells",11,518,2.12355212355212
+"EDN1","2 days","1","Fibroblasts and pericytes",5,291,1.71821305841924
+"EDN1","2 days","1","White blood cells",7,306,2.28758169934641
+"EDN1","2 days","2","Injured proximal tubule",12,317,3.78548895899054
+"EDN1","2 days","2","Other epithelial cells",87,3243,2.68270120259019
+"EDN1","2 days","2","Endothelial cells",25,445,5.61797752808989
+"EDN1","2 days","2","Fibroblasts and pericytes",6,279,2.1505376344086
+"EDN1","2 days","2","White blood cells",8,236,3.38983050847458
+"EDN1","2 days","3","Injured proximal tubule",4,102,3.92156862745098
+"EDN1","2 days","3","Other epithelial cells",28,1442,1.94174757281553
+"EDN1","2 days","3","Endothelial cells",11,222,4.95495495495495
+"EDN1","2 days","3","Fibroblasts and pericytes",4,115,3.47826086956522
+"EDN1","2 days","3","White blood cells",0,63,0
+"LCN2","2 days","1","Injured proximal tubule",8,916,0.873362445414847
+"LCN2","2 days","1","Other epithelial cells",262,12308,2.12869678258044
+"LCN2","2 days","1","Endothelial cells",19,518,3.66795366795367
+"LCN2","2 days","1","Fibroblasts and pericytes",10,291,3.43642611683849
+"LCN2","2 days","1","White blood cells",10,306,3.26797385620915
+"LCN2","2 days","2","Injured proximal tubule",7,317,2.20820189274448
+"LCN2","2 days","2","Other epithelial cells",90,3243,2.77520814061055
+"LCN2","2 days","2","Endothelial cells",28,445,6.29213483146067
+"LCN2","2 days","2","Fibroblasts and pericytes",10,279,3.584229390681
+"LCN2","2 days","2","White blood cells",10,236,4.23728813559322
+"LCN2","2 days","3","Injured proximal tubule",4,102,3.92156862745098
+"LCN2","2 days","3","Other epithelial cells",70,1442,4.85436893203883
+"LCN2","2 days","3","Endothelial cells",22,222,9.90990990990991
+"LCN2","2 days","3","Fibroblasts and pericytes",7,115,6.08695652173913
+"LCN2","2 days","3","White blood cells",7,63,11.1111111111111
+"S100A9","2 days","1","Injured proximal tubule",9,916,0.982532751091703
+"S100A9","2 days","1","Other epithelial cells",146,12308,1.18622034449139
+"S100A9","2 days","1","Endothelial cells",2,518,0.386100386100386
+"S100A9","2 days","1","Fibroblasts and pericytes",7,291,2.40549828178694
+"S100A9","2 days","1","White blood cells",6,306,1.96078431372549
+"S100A9","2 days","2","Injured proximal tubule",1,317,0.315457413249211
+"S100A9","2 days","2","Other epithelial cells",7,3243,0.215849522047487
+"S100A9","2 days","2","Endothelial cells",4,445,0.898876404494382
+"S100A9","2 days","2","Fibroblasts and pericytes",4,279,1.4336917562724
+"S100A9","2 days","2","White blood cells",7,236,2.96610169491525
+"S100A9","2 days","3","Injured proximal tubule",1,102,0.980392156862745
+"S100A9","2 days","3","Other epithelial cells",7,1442,0.485436893203884
+"S100A9","2 days","3","Endothelial cells",4,222,1.8018018018018
+"S100A9","2 days","3","Fibroblasts and pericytes",2,115,1.73913043478261
+"S100A9","2 days","3","White blood cells",1,63,1.58730158730159
+"HAVCR1","2 days","1","Injured proximal tubule",250,916,27.292576419214
+"HAVCR1","2 days","1","Other epithelial cells",240,12308,1.94995125121872
+"HAVCR1","2 days","1","Endothelial cells",4,518,0.772200772200772
+"HAVCR1","2 days","1","Fibroblasts and pericytes",5,291,1.71821305841924
+"HAVCR1","2 days","1","White blood cells",2,306,0.65359477124183
+"HAVCR1","2 days","2","Injured proximal tubule",50,317,15.7728706624606
+"HAVCR1","2 days","2","Other epithelial cells",53,3243,1.63428923835954
+"HAVCR1","2 days","2","Endothelial cells",14,445,3.14606741573034
+"HAVCR1","2 days","2","Fibroblasts and pericytes",6,279,2.1505376344086
+"HAVCR1","2 days","2","White blood cells",11,236,4.66101694915254
+"HAVCR1","2 days","3","Injured proximal tubule",13,102,12.7450980392157
+"HAVCR1","2 days","3","Other epithelial cells",30,1442,2.08044382801664
+"HAVCR1","2 days","3","Endothelial cells",10,222,4.5045045045045
+"HAVCR1","2 days","3","Fibroblasts and pericytes",1,115,0.869565217391304
+"HAVCR1","2 days","3","White blood cells",1,63,1.58730158730159
+"PTPRC","2 days","1","Injured proximal tubule",3,916,0.327510917030568
+"PTPRC","2 days","1","Other epithelial cells",103,12308,0.836854078648034
+"PTPRC","2 days","1","Endothelial cells",5,518,0.965250965250965
+"PTPRC","2 days","1","Fibroblasts and pericytes",1,291,0.343642611683849
+"PTPRC","2 days","1","White blood cells",71,306,23.202614379085
+"PTPRC","2 days","2","Injured proximal tubule",3,317,0.946372239747634
+"PTPRC","2 days","2","Other epithelial cells",45,3243,1.38760407030527
+"PTPRC","2 days","2","Endothelial cells",3,445,0.674157303370786
+"PTPRC","2 days","2","Fibroblasts and pericytes",4,279,1.4336917562724
+"PTPRC","2 days","2","White blood cells",47,236,19.9152542372881
+"PTPRC","2 days","3","Injured proximal tubule",0,102,0
+"PTPRC","2 days","3","Other epithelial cells",6,1442,0.416088765603329
+"PTPRC","2 days","3","Endothelial cells",1,222,0.45045045045045
+"PTPRC","2 days","3","Fibroblasts and pericytes",2,115,1.73913043478261
+"PTPRC","2 days","3","White blood cells",20,63,31.7460317460317
