@@ -27,6 +27,7 @@ GSE267650, that took no part in its construction.
 | Table S8 | `results/TableS8_samples.csv` (every analysed sample of the nine series) | 1 |
 | Table S9 | `results/TableS9_time_course.csv` (GSE267650: each reperfusion time against ischemia-only; gene by gene: `results/TableS9_time_course_genes.csv`) | 4 |
 | Table S11 | `results/TableS11_cell_type_origin.csv` (GSE139107, single-nucleus atlas of the mouse kidney: positive nuclei of five signature genes and two control genes in five groups of cells; each mouse: `results/TableS11_cell_type_origin_by_mouse.csv`) | 4 |
+| Table S12 | `results/TableS12_previous_study_genes.csv` (the 22 genes that You et al. 2022 name as results of their rank aggregation: human ortholog, adjusted rank score and signature membership) | 4 |
 | Figure 2 | `figures/Figure2_interventions.png` | 2 |
 | Figure 3 | `figures/Figure3_workflow.png` | 2 |
 | Section 2.4: concordance, median oriented log2 fold change, permutation p-value | `results/validation_summary.csv` (gene by gene: `results/validation_genes_vs_controls.csv`, `results/validation_genes_vs_ischemia.csv`) | 3 |
@@ -46,7 +47,7 @@ and `results/signature_one_to_one_sensitivity.csv` (notebook 2).
 notebook/    01_datasets.ipynb     GEO series -> per-dataset differential expression
              02_analysis.ipynb     signature, enrichment, figures, sensitivity analyses
              03_validation.ipynb   external validation on GSE267650
-             04_additional_analyses.ipynb   analyses added in the revision (Tables S4, S9 and S11)
+             04_additional_analyses.ipynb   analyses added in the revision (Tables S4, S9, S11 and S12)
 R/           the code the notebooks run, one module per step
 results/     tables (CSV)
 figures/     figures (PNG)
