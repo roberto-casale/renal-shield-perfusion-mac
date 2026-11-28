@@ -1,0 +1,7 @@
+"accession","organism","platform","n_control","n_IRI","genes","contrast"
+"GSE9943","Rattus norvegicus","GPL2996",6,6,3785,"bilateral IRI (45 min, 24 h) vs sham, Brown Norway and Sprague-Dawley rats"
+"GSE297154","Rattus norvegicus","GPL14746",4,4,19297,"IRI (60 min, day 3) vs sham (day 28); IRI day 28 and cisplatin arms excluded"
+"GSE329114","Rattus norvegicus","GPL25947 (RNA-seq)",3,3,15219,"IRI (45 min) vs sham; rapamycin arm excluded"
+"GSE52004","Mus musculus","GPL6246",3,3,24213,"whole-kidney total RNA: bilateral IRI (28 min, 24 h) vs sham"
+"GSE294969","Mus musculus","GPL24247 (RNA-seq)",3,5,16460,"wild-type males: nephrectomy + IRI (4 h) vs nephrectomy alone"
+"GSE192883","Mus musculus","GPL28457 (RNA-seq)",3,6,18552,"nephrectomy + unilateral IRI (28 or 30 min, 24 h) vs nephrectomy alone (sham)"

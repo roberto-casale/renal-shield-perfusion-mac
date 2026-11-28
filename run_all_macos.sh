@@ -6,7 +6,7 @@
 #   ./run_all_macos.sh datasets     notebook 1: GEO series -> per-dataset tables, Table 1
 #   ./run_all_macos.sh analysis     notebook 2: signature, enrichment, figures, Table S4
 #   ./run_all_macos.sh validation   notebook 3: external validation on GSE267650
-#   ./run_all_macos.sh additional   notebook 4: additional analyses (Tables S4, S9, S11 and S12)
+#   ./run_all_macos.sh additional   notebook 4: additional analyses (Tables S4, S9, S11, S12, S14 and S15)
 #   ./run_all_macos.sh all          notebooks 1, 2, 3 and 4, in this order
 #
 # Jupyter is taken from $JUPYTER if set, otherwise from the PATH. The locale is fixed to

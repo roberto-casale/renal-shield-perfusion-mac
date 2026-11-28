@@ -20,7 +20,7 @@ GSE267650, that took no part in its construction.
 | Table S1 | `results/TableS1_enrichment.csv` (gene counts of each database: `results/TableS1_database_counts.csv`) | 2 |
 | Table S2 | `results/TableS2_screening.csv` (decisions in `data/screening_decisions.csv`) | 1 |
 | Table S3 | `results/TableS3_series.csv` (input files, processing and model of each series) | 1 |
-| Table S4 | `results/TableS4_sensitivity.csv` (gene by gene: `results/TableS4_sensitivity_genes.csv`); without GSE30718: `results/TableS4_without_GSE30718.csv` (gene by gene: `results/TableS4_without_GSE30718_genes.csv`); without each series in turn: `results/TableS4_leave_one_out.csv` (gene by gene: `results/TableS4_leave_one_out_genes.csv`) | 2 and 4 |
+| Table S4 | `results/TableS4_sensitivity.csv` (gene by gene: `results/TableS4_sensitivity_genes.csv`); without GSE30718: `results/TableS4_without_GSE30718.csv` (gene by gene: `results/TableS4_without_GSE30718_genes.csv`); without each series in turn: `results/TableS4_leave_one_out.csv` (gene by gene: `results/TableS4_leave_one_out_genes.csv`); with six other eligible rodent series, and with all fifteen series: `results/TableS4_alternative_series.csv` (gene by gene: `results/TableS4_alternative_series_genes.csv`; the six series, their samples and their differential expression: `results/TableS4_alternative_series_datasets.csv`, `results/TableS4_alternative_series_samples.csv`, `results/DE_alternative_<series>.csv`) | 2 and 4 |
 | Table S5 | `results/TableS5_GSE267650_samples.csv` (animals per group and time point: `results/TableS5_GSE267650_groups.csv`) | 3 |
 | Table S6 | `results/TableS6_concordance_by_direction.csv` | 3 |
 | Table S7 | `results/TableS7_signature_all_genes.csv` (every tested gene) | 2 |
@@ -28,6 +28,8 @@ GSE267650, that took no part in its construction.
 | Table S9 | `results/TableS9_time_course.csv` (GSE267650: each reperfusion time against ischemia-only; gene by gene: `results/TableS9_time_course_genes.csv`) | 4 |
 | Table S11 | `results/TableS11_cell_type_origin.csv` (GSE139107, single-nucleus atlas of the mouse kidney: positive nuclei of five signature genes and two control genes in five groups of cells; each mouse: `results/TableS11_cell_type_origin_by_mouse.csv`) | 4 |
 | Table S12 | `results/TableS12_previous_study_genes.csv` (the 22 genes that You et al. 2022 name as results of their rank aggregation: human ortholog, adjusted rank score and signature membership) | 4 |
+| Table S14 | `results/TableS14_species_consistency.csv` (signature genes that change in their assigned direction in each species, and in three inflammatory pathways; gene by gene: `results/TableS14_species_consistency_genes.csv`) | 4 |
+| Table S15 | `results/TableS15_cisplatin.csv` (GSE297154: signature genes after IRI and after cisplatin; gene by gene: `results/TableS15_cisplatin_genes.csv`) | 4 |
 | Figure 2 | `figures/Figure2_interventions.png` | 2 |
 | Figure 3 | `figures/Figure3_workflow.png` | 2 |
 | Section 2.4: concordance, median oriented log2 fold change, permutation p-value | `results/validation_summary.csv` (gene by gene: `results/validation_genes_vs_controls.csv`, `results/validation_genes_vs_ischemia.csv`) | 3 |
@@ -47,7 +49,7 @@ and `results/signature_one_to_one_sensitivity.csv` (notebook 2).
 notebook/    01_datasets.ipynb     GEO series -> per-dataset differential expression
              02_analysis.ipynb     signature, enrichment, figures, sensitivity analyses
              03_validation.ipynb   external validation on GSE267650
-             04_additional_analyses.ipynb   analyses added in the revision (Tables S4, S9, S11 and S12)
+             04_additional_analyses.ipynb   analyses added in the revision (Tables S4, S9, S11, S12, S14 and S15)
 R/           the code the notebooks run, one module per step
 results/     tables (CSV)
 figures/     figures (PNG)
@@ -69,8 +71,8 @@ Rscript R/00_install.R          # R packages into env/rlib (versions in renv.loc
 
 On Windows: `.\run_all.ps1` (setup, then the four notebooks). Notebook 1 downloads the
 GEO series into `data/`; notebooks 2, 3 and 4 can be run on their own once the files in
-`results/` exist (notebook 4 uses the outputs of notebook 3, and downloads the files of
-GSE139107, 87 MB, into `data/singlecell/`).
+`results/` exist (notebook 4 uses the outputs of notebook 3, downloads the files of
+GSE139107, 87 MB, into `data/singlecell/`, and six further GEO series into `data/geo/`).
 
 ## Licence
 

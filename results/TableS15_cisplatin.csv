@@ -1,0 +1,3 @@
+"comparison","n_injured","n_reference","genes_measured","concordant","concordance","median_oriented_logFC"
+"IRI vs sham operation",4,4,244,197,0.807377049180328,1.024126539375
+"Cisplatin vs saline",4,4,244,200,0.819672131147541,1.56240956375

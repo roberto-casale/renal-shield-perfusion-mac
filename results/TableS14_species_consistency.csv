@@ -1,0 +1,5 @@
+"genes","human_counted","human_measured","mouse_counted","mouse_measured","rat_counted","rat_measured","all_species_counted","all_species_measured"
+"All signature genes",223,256,251,256,228,249,194,249
+"TNF signaling pathway",23,23,23,23,21,22,21,22
+"IL-17 signaling pathway",16,16,16,16,13,15,13,15
+"NF-kappa B signaling pathway",12,12,12,12,10,10,10,10
