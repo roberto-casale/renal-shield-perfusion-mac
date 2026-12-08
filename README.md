@@ -1,7 +1,8 @@
 # A consensus transcriptomic signature of renal ischemia–reperfusion injury
 
 Code, results and figures of the article *A Consensus Transcriptomic Signature of Renal
-Ischemia–Reperfusion Injury to Guide Ex-Vivo Graft Reconditioning*.
+Ischemia–Reperfusion Injury*, published in the International Journal of Molecular Sciences
+(see [How to cite](#how-to-cite)).
 
 Nine public transcriptomic series of renal ischemia–reperfusion injury (human, mouse and
 rat, from the Gene Expression Omnibus) are analysed one by one, mapped to human orthologs
@@ -32,7 +33,7 @@ GSE267650, that took no part in its construction.
 | Table S15 | `results/TableS15_cisplatin.csv` (GSE297154: signature genes after IRI and after cisplatin; gene by gene: `results/TableS15_cisplatin_genes.csv`) | 4 |
 | Figure 2 | `figures/Figure2_interventions.png` | 2 |
 | Figure 3 | `figures/Figure3_workflow.png` | 2 |
-| Section 2.4: concordance, median oriented log2 fold change, permutation p-value | `results/validation_summary.csv` (gene by gene: `results/validation_genes_vs_controls.csv`, `results/validation_genes_vs_ischemia.csv`) | 3 |
+| Section 2.4: concordance, median of the oriented log2 fold changes, mean of the oriented moderated t-statistics, permutation p-value | `results/validation_summary.csv` (gene by gene: `results/validation_genes_vs_controls.csv`, `results/validation_genes_vs_ischemia.csv`) | 3 |
 
 In `results/Table2_signature.csv` the signature rule uses `FDR_posthoc` (Section 4.4); the
 columns `FDR_up`, `FDR_down`, `meta_FDR` and `consensus` are intermediate values of the
@@ -73,6 +74,14 @@ On Windows: `.\run_all.ps1` (setup, then the four notebooks). Notebook 1 downloa
 GEO series into `data/`; notebooks 2, 3 and 4 can be run on their own once the files in
 `results/` exist (notebook 4 uses the outputs of notebook 3, downloads the files of
 GSE139107, 87 MB, into `data/singlecell/`, and six further GEO series into `data/geo/`).
+
+## How to cite
+
+Pesce F, Dello Strologo A, Casale R, Strizzi CT, Romagnoli J, Boggi U, Urbani A,
+Tshomba Y, Grandaliano G. A Consensus Transcriptomic Signature of Renal Ischemia–Reperfusion
+Injury. *Int. J. Mol. Sci.* 2026, 27, 11098. https://doi.org/10.3390/ijms272311098
+
+The results reported in the article correspond to version v1.3.0 of this repository.
 
 ## Licence
 
